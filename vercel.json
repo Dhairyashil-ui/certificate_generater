@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/certificate/UC-b2b9bb48-03b7-4e21-8a6d-609800cde6d0/",
+      "permanent": false
+    }
+  ]
+}
