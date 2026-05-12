@@ -1,0 +1,68 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1c1d1f; line-height: 1.4; background-color: #fff; }
+
+/* Header */
+.header { display: flex; align-items: center; padding: 10px 24px; box-shadow: 0 2px 4px rgba(0,0,0,.08); background: #fff; position: relative; z-index: 100; font-size: 14px;}
+.header-logo { margin-right: 20px; display: flex; align-items: center; }
+.header-logo svg { height: 28px; }
+.header-link { color: #1c1d1f; text-decoration: none; padding: 10px; cursor: pointer; white-space: nowrap; }
+.header-link:hover { color: #5624d0; }
+.search-bar { flex-grow: 1; margin: 0 20px; display: flex; align-items: center; border: 1px solid #1c1d1f; border-radius: 9999px; padding: 0 16px; height: 48px; background: #f7f9fa; }
+.search-bar:focus-within { background: #fff; }
+.search-bar svg { width: 16px; height: 16px; color: #6a6f73; margin-right: 12px; }
+.search-bar input { border: none; background: transparent; outline: none; width: 100%; font-size: 14px; }
+.header-icons { display: flex; align-items: center; gap: 16px; margin-left: 10px; }
+.header-icons svg { width: 20px; height: 20px; color: #1c1d1f; cursor: pointer; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; background: #1c1d1f; color: #fff; display: flex; justify-content: center; align-items: center; font-weight: 700; font-size: 12px; cursor: pointer; }
+
+/* Main Content */
+.container { display: flex; max-width: 1100px; margin: 40px auto; padding: 0 24px; gap: 40px; align-items: flex-start; }
+.left-column { flex: 1; }
+.right-column { width: 320px; flex-shrink: 0; }
+
+/* Certificate Box */
+.certificate-box { border: 1px solid #d1d7dc; padding: 60px 48px; position: relative; }
+.cert-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 80px; }
+.cert-logo svg { height: 40px; }
+.cert-meta { text-align: right; font-size: 10px; color: #6a6f73; display: flex; flex-direction: column; gap: 4px;}
+
+.cert-body { margin-bottom: 60px; }
+.cert-label { font-size: 12px; font-weight: 700; color: #6a6f73; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.5px; }
+.cert-title { font-size: 40px; font-weight: 700; line-height: 1.2; margin-bottom: 16px; color: #1c1d1f; }
+.cert-instructors { font-size: 14px; color: #1c1d1f; font-weight: 700; }
+.cert-instructors span { color: #6a6f73; font-weight: normal; margin-right: 8px;}
+
+.cert-footer { display: flex; flex-direction: column; gap: 4px; }
+.cert-name { font-size: 32px; font-weight: 700; color: #1c1d1f; margin-bottom: 8px; }
+.cert-date, .cert-length { font-size: 12px; color: #1c1d1f; font-weight: 700; }
+.cert-date span, .cert-length span { color: #6a6f73; font-weight: normal; margin-right: 4px;}
+
+.cert-description { margin-top: 16px; font-size: 12px; color: #6a6f73; line-height: 1.5; }
+
+/* Right Column Details */
+.section-title { font-size: 16px; font-weight: 700; margin-bottom: 16px; }
+.recipient { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+.recipient .avatar { width: 48px; height: 48px; font-size: 16px; }
+.recipient-name { font-size: 14px; font-weight: 700; }
+
+.course-card { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.course-image { width: 100%; aspect-ratio: 16/9; object-fit: cover; border: 1px solid #d1d7dc; }
+.course-title { font-size: 16px; font-weight: 700; line-height: 1.2; margin-top: 8px; color: #1c1d1f;}
+.course-instructor { font-size: 12px; color: #6a6f73; }
+.course-rating { display: flex; align-items: center; gap: 4px; font-size: 12px; }
+.course-rating .score { font-weight: 700; color: #b4690e; }
+.course-rating .stars svg { width: 12px; height: 12px; fill: #b4690e; }
+.course-rating .count { color: #6a6f73; }
+.course-meta { font-size: 12px; color: #6a6f73; }
+.course-price { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.course-price .original { font-size: 14px; font-weight: 400; color: #6a6f73; text-decoration: line-through; }
+.bestseller-badge { display: inline-block; background-color: #eceb98; color: #3d3c0a; font-size: 12px; font-weight: 700; padding: 4px 8px; margin-top: 4px; align-self: flex-start; }
+
+.actions { display: flex; gap: 16px; margin-bottom: 24px; }
+.btn { flex: 1; display: flex; justify-content: center; align-items: center; gap: 8px; padding: 0 12px; height: 40px; background: #fff; border: 1px solid #5624d0; color: #5624d0; font-weight: 700; font-size: 14px; cursor: pointer; transition: background-color 0.2s; }
+.btn:hover { background-color: rgba(86,36,208,0.04); }
+.btn svg { width: 16px; height: 16px; fill: #5624d0; }
+
+.update-link { font-size: 12px; color: #6a6f73; }
+.update-link a { color: #5624d0; text-decoration: none; font-weight: 700; }
+.update-link a:hover { text-decoration: underline; }
